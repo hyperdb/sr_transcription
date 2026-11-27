@@ -1,0 +1,7 @@
+{
+  "input_dir": "./input",
+  "output_dir": "./output",
+  "processed_dir": "./processed",
+  "keywords": [],
+  "silence_db": -45
+}
